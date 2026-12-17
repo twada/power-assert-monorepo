@@ -11,3 +11,7 @@ updates:
     cooldown:
       # avoid freshly published versions (supply chain attack mitigation)
       default-days: 7
+      # packages that the maintainer develops and releases are taken as
+      # soon as they are published
+      exclude:
+        - "@twada/*"
