@@ -52,7 +52,7 @@
   "dependencies": {
     "@power-assert/transpiler": "^0.7.1",
     "@power-assert/transpiler-core": "^0.5.1",
-    "@rollup/pluginutils": "^5.4.0"
+    "@rollup/pluginutils": "^5.6.1"
   },
   "peerDependencies": {
     "@power-assert/runtime": "^0.3.2"
